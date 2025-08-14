@@ -1,0 +1,123 @@
+
+:root {
+    --green: hsl(75, 94%, 57%);
+    --white: hsl(0, 0%, 100%);
+    --grey-700: hsl(0, 0%, 20%);
+    --grey-800: hsl(0, 0%, 12%);
+    --grey-900: hsl(0, 0%, 8%);
+
+    --font-family: 'Inter', sans-serif;
+    --font-size-paragraph: 14px;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--grey-900);
+    color: var(--white);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.card {
+    background-color: var(--grey-800);
+    padding: 2rem;
+    border-radius: 12px;
+    text-align: center;
+    width: 300px;
+}
+
+.avatar {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.name {
+    margin: 1.5rem 0 0.5rem;
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.location {
+    color: var(--green);
+    font-size: var(--font-size-paragraph);
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+
+.bio {
+    font-size: var(--font-size-paragraph);
+    margin-bottom: 1.75rem;
+    font-weight: 400;
+    opacity: 0.75;
+}
+
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.btn {
+    display: block;
+    background-color: var(--grey-700);
+    color: var(--white);
+    text-decoration: none;
+    padding: 0.75rem;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: var(--font-size-paragraph);
+    transition: background-color 0.3s ease, color 0.3s ease, filter 0.2s ease, transform 0.1s ease;
+}
+
+.btn:hover {
+    background-color: var(--green);
+    color: var(--grey-900);
+}
+
+.btn:active {
+    filter: brightness(0.9);
+    transform: scale(0.97);
+}
+
+.btn:focus {
+    outline: 2px solid var(--green);
+    outline-offset: 2px;
+}
+
+/* Mobile */
+@media (max-width: 375px) {
+    .card {
+        width: 90%;
+        padding: 1.5rem;
+    }
+    .avatar {
+        width: 72px;
+        height: 72px;
+    }
+    .name {
+        font-size: 1.2rem;
+    }
+    .bio {
+        font-size: 0.85rem;
+    }
+}
+
+/* Desktop */
+@media (min-width: 1440px) {
+    .card {
+        width: 350px;
+        padding: 2.5rem;
+    }
+    .avatar {
+        width: 96px;
+        height: 96px;
+    }
+    .name {
+        font-size: 1.5rem;
+    }
+}
